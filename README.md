@@ -27,7 +27,7 @@
 <td width="50%" align="center">
  <h1>Things I have worked with</h1>
   
-[![My Skills](https://skillicons.dev/icons?i=cpp,html,java,mysql,latex,py,vscode,windows,mint&perline=3&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,html,java,mysql,latex,py,vscode,windows,linux&perline=3&theme=light)](https://skillicons.dev)
 
  <h1>Hobbies</h1>
  <h1>
